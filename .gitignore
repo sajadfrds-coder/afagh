@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+*.log
+.DS_Store
+.zcode-site/
+data/*.db*
+data/backups/
+data/*.json
+*.sqlite*
+tsconfig.tsbuildinfo
+public/fonts/
+public/icons/

@@ -1,0 +1,31 @@
+{
+  "name": "afagh-latam-desk",
+  "version": "18.0.0",
+  "private": true,
+  "description": "اپ میز مطالعات و همکاری‌های فرهنگی آمریکای لاتین — آفاق ملل",
+  "scripts": {
+    "postinstall": "node scripts/decode-assets.js",
+    "predev": "node scripts/decode-assets.js",
+    "prebuild": "node scripts/decode-assets.js",
+    "prestart": "node scripts/decode-assets.js",
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.2",
+    "next": "^15.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "vazirmatn": "^33.0.3",
+    "z-ai-web-dev-sdk": "^0.0.18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.7.0"
+  }
+}
